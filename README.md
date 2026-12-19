@@ -58,8 +58,8 @@ Across the four training runs saved in the notebook, validation accuracy rose fr
 | [`08_Text_Classification/`](08_Text_Classification/) | TextCNN sentence classifier in TensorFlow |
 | [`09_Generative_AI/`](09_Generative_AI/) | LoRA fine-tuning of BERT for sentiment (74.5% held-out accuracy training 0.27% of the weights), and CLIP zero-shot image classification |
 | [`10_AI_Agents/`](10_AI_Agents/) | Multi-agent GTM planner (n8n + CrewAI + MCP), healthcare assistant, InsightForge BI, banking support multi-agent (LangGraph), cashflow agent ecosystem |
-| [`11_Machine_Learning_Fundamentals/`](11_Machine_Learning_Fundamentals/) | Coursework from Cornell's Applied Machine Learning and AI program: data preparation, KNN, decision trees and ensembles, regression, model evaluation, NLP and neural networks, RAG |
 | [`11_Data_Engineering/`](11_Data_Engineering/) | Man of the Match Ledger: a multi-source ingestion agent, SQLite with an audit log, JSON export and a static website |
+| [`12_Machine_Learning_Fundamentals/`](12_Machine_Learning_Fundamentals/) | Coursework from Cornell's Applied Machine Learning and AI program: data preparation, KNN, decision trees and ensembles, regression, model evaluation, NLP and neural networks, RAG |
 | [`certifications/`](certifications/) | Certificates in agentic and generative AI |
 
 Each folder has its own README describing its files.
