@@ -10,7 +10,7 @@ I'm looking for **ML / AI engineering roles**, especially in NLP and agentic AI.
 
 **Where to start:** the [trading agent](my_personal_agentic_ai/) and the [multi-agent GTM system](10_AI_Agents/gtm_multi_agent/) for agentic AI, then the [question-answering capstone](01_NLP_Question_Answering/bert_qa_tuning.ipynb) for model fine-tuning.
 
-**Certifications:** Applied Agentic AI: Systems, Design & Impact (Microsoft and Simplilearn) · Applied Generative AI Specialization (Purdue University Online) · Advanced Generative AI: Image Generation (Simplilearn). [Details and certificates](certifications/)
+**Certifications:** Applied Agentic AI: Systems, Design & Impact (Microsoft and Simplilearn) · Applied Generative AI Specialization (Purdue University Online) · Advanced Generative AI: Image Generation (Simplilearn) · Applied Machine Learning and AI (Cornell University, through eCornell). [Details and certificates](certifications/)
 
 GitHub: [@fgbah](https://github.com/fgbah)
 
