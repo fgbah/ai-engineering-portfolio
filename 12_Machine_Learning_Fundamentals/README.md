@@ -1,6 +1,6 @@
 # Machine Learning Fundamentals
 
-Notebooks from my coursework in Cornell University's **Applied Machine Learning and AI** certificate program (Cornell Tech, through eCornell, completed February 2026; see [certifications](../certifications/)). Each notebook comes with an HTML export where one was saved, so it can be read without Jupyter.
+Notebooks from my coursework in Cornell University's **Applied Machine Learning and AI** certificate program (Cornell Tech, through eCornell, completed February 2026; see [certifications](../certifications/)). Open any notebook to read it on GitHub, with its code and results.
 
 | Folder | Topics |
 |---|---|
