@@ -48,6 +48,7 @@ Across the four training runs saved in the notebook, validation accuracy rose fr
 | Folder | Contents |
 |---|---|
 | [`my_personal_agentic_ai/`](my_personal_agentic_ai/) | A Claude-powered trading agent that reviews its own trades and suggests strategy changes |
+| [`trading_app`](https://github.com/fgbah/trading_app) *(separate private repo)* | The full stock and crypto trading bot on the Alpaca API: sector-specialist review agents, circuit breakers, position sizing and a Flask dashboard |
 | [`01_NLP_Question_Answering/`](01_NLP_Question_Answering/) | Extractive question answering with BERT and DistilBERT: fine-tuning, teacher-student training, visualization |
 | [`02_Text_Embedding_Similarity/`](02_Text_Embedding_Similarity/) | Sentence embeddings with BERT and sentence-transformers, semantic similarity scoring |
 | [`03_Text_Summarization/`](03_Text_Summarization/) | Abstractive summarization (basic and PyTorch versions) |
